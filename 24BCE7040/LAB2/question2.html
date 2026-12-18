@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="center-container">
+    <form class="signup-form">
+      <div class="form-header">
+        <h2>Create Account</h2>
+      </div>
+
+      <div class="form-body">
+        <div class="row">
+          <div class="col">
+            <label for="fname">First name *</label>
+            <input type="text" id="fname" placeholder="enter your first name" required>
+          </div>
+          <div class="col">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="enter your last name">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="enter your email" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="pass">Password *</label>
+            <input type="password" id="pass" placeholder="enter your password" required>
+          </div>
+          <div class="col">
+            <label for="cpass">Confirm Password *</label>
+            <input type="password" id="cpass" placeholder="enter your password again" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label>Gender:</label>
+            <div class="inline-options">
+              <label><input type="radio" name="gender" value="male"> Male</label>
+              <label><input type="radio" name="gender" value="female"> Female</label>
+            </div>
+          </div>
+          <div class="col">
+            <label>Hobbies</label>
+            <div class="inline-options">
+              <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+              <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+              <label><input type="checkbox" name="hobbies" value="travel"> Travel</label>
+              <label><input type="checkbox" name="hobbies" value="movies"> Movies</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="source">Source of Income</label>
+            <select id="source">
+              <option value="employed">Employed</option>
+              <option value="self">Self-Employed</option>
+              <option value="student">Student</option>
+            </select>
+          </div>
+          <div class="col">
+            <label for="income">Income</label>
+            <div class="range-group">
+              <input type="range" id="income" min="0" max="100" value="20" oninput="incomeVal.textContent = this.value + 'K'">
+              <span id="incomeVal" class="badge">20K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="pic">Upload Profile Picture</label>
+            <input type="file" id="pic">
+          </div>
+          <div class="col">
+            <label for="age">Age</label>
+            <input type="number" id="age" min="0" max="120" value="18">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="bio">Bio</label>
+            <textarea id="bio" rows="4"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-footer">
+        <button type="submit">Create</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
