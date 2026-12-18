@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form - Dark Emerald Theme</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Font Awesome v4 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 50%, #065f46 100%);
+      padding: 20px;
+    }
+
+    .login-card {
+      background: #1e293b;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 12px;
+      padding: 45px 40px 35px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+      border: 1px solid #334155;
+    }
+
+    .login-card h2 {
+      text-align: center;
+      font-size: 30px;
+      font-weight: 700;
+      color: #f8fafc;
+      margin-bottom: 35px;
+    }
+
+    .input-group {
+      margin-bottom: 22px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+
+    .input-wrapper {
+      display: flex;
+      align-items: center;
+      border-bottom: 1.5px solid #475569;
+      padding-bottom: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .input-wrapper:focus-within {
+      border-bottom-color: #10b981;
+    }
+
+    .input-wrapper i {
+      color: #94a3b8;
+      font-size: 15px;
+      margin-right: 12px;
+      width: 16px;
+      text-align: center;
+    }
+
+    .input-wrapper:focus-within i {
+      color: #10b981;
+    }
+
+    .input-wrapper input {
+      background: transparent;
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 13px;
+      color: #f8fafc;
+    }
+
+    .input-wrapper input::placeholder {
+      color: #64748b;
+    }
+
+    .forgot-password {
+      text-align: right;
+      margin-top: -12px;
+      margin-bottom: 28px;
+    }
+
+    .forgot-password a {
+      font-size: 12px;
+      color: #94a3b8;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .forgot-password a:hover {
+      color: #10b981;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(90deg, #10b981 0%, #06b6d4 100%);
+      color: #0f172a;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      cursor: pointer;
+      transition: opacity 0.3s, transform 0.2s;
+    }
+
+    .login-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .divider-text {
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 35px;
+      margin-bottom: 16px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 60px;
+    }
+
+    .social-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #f8fafc;
+      background-color: #334155;
+      border: 1px solid #475569;
+      text-decoration: none;
+      font-size: 18px;
+      transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+    }
+
+    .social-btn:hover {
+      transform: scale(1.1);
+      border-color: #10b981;
+    }
+
+    .github:hover {
+      background-color: #111827;
+    }
+
+    .google:hover {
+      background-color: #ea4335;
+    }
+
+    .facebook:hover {
+      background-color: #3b5998;
+    }
+
+    .signup-section {
+      text-align: center;
+    }
+
+    .signup-section p {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-bottom: 8px;
+    }
+
+    .signup-section a {
+      font-size: 12px;
+      font-weight: 600;
+      color: #10b981;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+    }
+
+    .signup-section a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <h2>Login</h2>
+
+    <form action="#" method="post">
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-wrapper">
+          <i class="fa fa-user" aria-hidden="true"></i>
+          <input type="text" id="username" name="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-wrapper">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" id="password" name="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <div class="forgot-password">
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+    </form>
+
+    <div class="divider-text">Or Sign Up Using</div>
+
+    <div class="social-icons">
+      <a href="#" class="social-btn github" aria-label="GitHub">
+        <i class="fa fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="#" class="social-btn google" aria-label="Google">
+        <i class="fa fa-google" aria-hidden="true"></i>
+      </a>
+      <a href="#" class="social-btn facebook" aria-label="Facebook">
+        <i class="fa fa-facebook" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <div class="signup-section">
+      <p>Or Sign Up Using</p>
+      <a href="#">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>
